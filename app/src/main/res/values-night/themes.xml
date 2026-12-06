@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Тема для темного режима -->
+    <style name="Base.Theme.GeoQuiz" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <!-- Цвет статус-бара для темной темы (темный) -->
+        <item name="android:statusBarColor">#121212</item>
+        <!-- В темной теме иконки на статус-баре должны быть светлыми -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.GeoQuiz" parent="Base.Theme.GeoQuiz" />
+</resources>

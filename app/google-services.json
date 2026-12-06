@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346672888941",
+    "project_id": "uliana-caf06",
+    "storage_bucket": "uliana-caf06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346672888941:android:10ef72ff4c3c0147779364",
+        "android_client_info": {
+          "package_name": "com.example.geoquiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSCEjqXBa5z2geP2auaJevjO1Ct38PGZo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

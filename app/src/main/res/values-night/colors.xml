@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Темная тема -->
+    <color name="window_background">#121212</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="button_bg">#1E1E1E</color>
+
+    <color name="btn_bg_normal">#2C2C2C</color>
+    <color name="btn_text_normal">#BB86FC</color>
+    <color name="purple_500">#BB86FC</color>
+    <color name="green_correct">#81C784</color>
+    <color name="red_wrong">#E57373</color>
+    <color name="grey_light">#2C2C2C</color>
+</resources>

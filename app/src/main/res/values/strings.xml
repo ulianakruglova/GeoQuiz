@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">GeoQuiz</string>
+
+    <!-- Строки для интерфейса (убирают желтые предупреждения) -->
+    <string name="score_zero">Очки: 0</string>
+    <string name="question_default">Флаг какой страны изображен на экране?</string>
+    <string name="correct_text">Правильно!</string>
+    <string name="next_question_btn">Следующий вопрос</string>
+    <string name="arrow_left">&#8592;</string>
+    <string name="arrow_right">&#8594;</string>
+    <string name="level_1_text">Уровень 1: 1 / 7</string>
+
+
+    <string name="desc_info">Информация</string>
+    <string name="desc_hint">Подсказка</string>
+    <string name="desc_profile">Профиль</string>
+    <string name="desc_back">Назад</string>
+    <!-- Информация об авторе для экрана AuthorActivity -->
+    <string name="author_info">Индивидуальный проект на тему «Географический квиз». \n\n Дисциплина: «МДК.01.03. Разработка мобильных приложений». \n\n Подготовила: студентка группы 406-ИС-23 Круглова У.Е. \n\n Руководитель проекта: Кусков Ф.В.</string>
+</resources>
